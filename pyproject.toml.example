@@ -1,0 +1,40 @@
+[project]
+name = "ai-voice-receptionist-backend"
+version = "0.1.0"
+description = "FastAPI backend for a browser-based AI voice receptionist"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "openai",
+  "pydantic>=2",
+  "pydantic-settings",
+  "httpx",
+  "websockets",
+]
+
+[dependency-groups]
+dev = [
+  "pytest",
+  "pytest-asyncio",
+  "pytest-cov",
+  "httpx",
+  "ruff",
+  "mypy",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]

@@ -1,0 +1,11 @@
+# Optional compatibility file.
+# Prefer `uv sync` with pyproject.toml for development.
+
+fastapi
+uvicorn[standard]
+openai
+pydantic
+pydantic-settings
+httpx
+websockets
+python-dotenv

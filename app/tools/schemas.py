@@ -1,0 +1,13 @@
+from app.domain.appointments import Appointment, AppointmentCreateRequest
+from app.domain.availability import AvailabilityRequest, AvailabilityResponse
+from app.domain.business import BusinessInformationResponse
+from app.domain.escalation import EscalationRequest, EscalationResult
+
+GetBusinessInformationInput = BusinessInformationResponse
+CheckAvailabilityInput = AvailabilityRequest
+CheckAvailabilityOutput = AvailabilityResponse
+CreateAppointmentInput = AppointmentCreateRequest
+CreateAppointmentOutput = Appointment
+TransferToHumanInput = EscalationRequest
+TransferToHumanOutput = EscalationResult
+
