@@ -129,9 +129,6 @@ On restricted Windows environments, set `PLAYWRIGHT_BROWSERS_PATH` to a writable
 - No real calendar integration.
 - Voice sessions require a valid server-side OpenAI API key.
 
-## Screenshots
-
-Screenshot capture instructions are in `docs/screenshots.md`.
 
 ## License
 
